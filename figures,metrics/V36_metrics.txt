@@ -1,0 +1,17 @@
+[V36] frames=36001, windows=36001
+frame_threshold=0.3
+
+# Frame-based metrics
+TN=27609 FP=854 FN=165 TP=7373
+Frame_Precision=0.896195
+Frame_Recall=0.978111
+Frame_F1=0.935363
+
+# Confusion Matrix (rows=Actual, cols=Pred)
+[[27609   854]
+ [  165  7373]]
+
+# Event-based (IoU>=0.3) metrics
+Event_Precision_IoU=0.878049
+Event_Recall_IoU=0.818182
+Event_F1_IoU=0.847059
